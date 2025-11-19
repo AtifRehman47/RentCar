@@ -1,0 +1,868 @@
+body{
+       margin: 0;
+       padding: 0;     
+       font-family: "Poppins", sans-serif;                
+}
+
+:root{
+      --buttoncolor:rgba(21, 114, 211, 1);  
+      --colorcontent: rgba(109, 109, 109, 1);    
+      --iconscolor: rgba(197, 197, 233, 0.396);      
+      --textdarkesh:rgb(37, 37, 37);          
+}
+
+/* navbarworking  */
+
+.navbar{
+        display: flex;
+        align-items: center;    
+        margin: 30px auto;     
+        justify-content: center;  
+        font-size: 20px;          
+}
+.navbar>.logo>img{
+        width: 150px;                      
+}
+.ul{
+      display: flex;     
+      gap: 20px;    
+      list-style: none;               
+}
+li>a{
+       color: var(--colorcontent);
+       text-decoration: none;                    
+}
+
+.btncontainer{ 
+       margin-left: 20px; 
+       padding: 5px;  
+}
+.btncontainer>.secndbtn{
+         background-color: var(--buttoncolor);  
+         border: none;       
+         color: white;  
+         padding: 10px;   
+         border-radius: 5px;       
+}
+
+
+/* section working start  */
+
+.containerone{
+          display: flex;  
+          align-items: center;
+          justify-content: space-between;
+          width: 100%;
+          max-width: 1200px;                    
+          margin: 0 auto;               
+}
+.textonecontainer{
+          flex: 1;                    
+}
+.textonecontainer>p{
+         font-size: 25px;  
+         color: var(--colorcontent);                   
+}
+.imgcontainer img{
+         width: 500px;
+         height: auto;                     
+}
+
+
+/* --------------------------------- */
+
+.containertwo{
+        display: flex;   
+        align-items: center;    
+        justify-content: space-evenly;    
+        margin-top: 50px; 
+        margin-left: 20px;
+        margin-right: 20px;
+        box-shadow: 2px 2px 5px rgb(31, 31, 32), -2px -2px 5px rgb(53, 53, 53); 
+        margin-bottom: 10px; 
+        padding: 10px; 
+}
+
+.locationcontainer>h4{
+         color: var(--colorcontent);                     
+}
+
+.pickupcontainer>h4{
+         color: var(--colorcontent);                     
+}
+
+.returndatecontainer>h4{
+         color: var(--colorcontent);                     
+}
+
+.returndatecontainer>button{
+          background-color: var(--buttoncolor);  
+          color: white;
+          padding: 10px;
+          width: 100px; 
+          border: none;
+          font-weight: bold;                 
+}
+
+
+/* -------------------------------- */
+
+.containerthree{
+          text-align: center;   
+          margin-top: 50px;                
+}
+.containerthree>button{
+          width: 150px;
+          padding: 10px;
+          color: var(--buttoncolor);  
+          font-weight: bold;  
+          background-color: rgba(197, 197, 233, 0.396);   
+          border: none;              
+}
+
+.containerthree>p{
+           font-size: 50px;
+           color:var(--textdarkesh); 
+}
+
+/* -------------------------------- */
+
+.containerfour{
+         display: flex;    
+         gap: 30px;  
+         align-items: center;
+         justify-content: space-evenly;    
+         margin-left: 40px;
+         margin-right: 40px;          
+}
+.foursecone>h5{
+        font-weight: bold;
+        font-size: 20px;  
+        color:var(--textdarkesh) ;                    
+}
+.foursectwo>h5{
+          font-weight: bold;
+        font-size: 20px;  
+        color:var(--textdarkesh) ;                      
+}
+.foursecthree>h5{
+          font-weight: bold;
+        font-size: 20px;  
+        color:var(--textdarkesh) ;                     
+}
+
+/* -------------------------------- */
+
+.containerfive{
+          align-items: center; 
+          margin-top: 80px;   
+          display: flex;
+          justify-content: space-between;
+}
+.containerfive>img:hover{
+         cursor: pointer;                     
+}
+
+/* ---------------------------------------- */
+
+.containersix{
+       display: flex;  
+       margin-top: 80px;  
+       align-items: center;
+       justify-content: space-between;    
+       margin-right: 30px; 
+       gap: 50px;            
+}
+
+.contentsixbox{
+        margin-top: 50px;                      
+}
+.contentsixtext>button{
+       background-color: var(--iconscolor);  
+       color: var(--buttoncolor);
+       padding: 10px;  
+       font-weight: bold;
+       border: none;                  
+}
+.contentsixtext>.perasixtext{
+         font-weight: bold; 
+         font-size: 35px; 
+         color: var(--textdarkesh);                   
+}
+
+
+/* -------------------------------------- */
+
+.containerseven{
+           margin-top: 50px;  
+           text-align: center;
+           width: 100%;                 
+}
+.contentseventext>button{
+         background-color: var(--iconscolor);    
+         color: var(--buttoncolor); 
+         font-weight: bold;
+         padding: 10px;    
+         border: none;       
+}
+.contentseventext>p{
+         font-size: 40px;   
+         line-height: 0;    
+         color: var(--textdarkesh);             
+}
+
+/* --------------------------------------- */
+
+.containereightCards{
+        display: flex; 
+        margin-top: 100px;  
+        justify-content: space-around;  
+        text-align: center; 
+        margin-bottom: 20px;   
+                   
+}
+.containereightCards>.card1{
+          box-shadow: 5px 5px 5px grey;                    
+}
+.card1>button{
+       background-color: var(--buttoncolor);  
+       border: none;
+       padding: 10px;
+       color: white;                     
+}
+
+.containereightCards>.card2{
+          box-shadow: 5px 5px 5px grey;                    
+}
+.card2>button{
+         background-color: var(--buttoncolor);  
+       border: none;
+       padding: 10px;
+       color: white;                       
+}
+
+.containereightCards>.card3{
+          box-shadow: 5px 5px 5px grey;                    
+}
+.card3>button{
+         background-color: var(--buttoncolor);  
+       border: none;
+       padding: 10px;
+       color: white;                       
+}
+
+.containereightCards>.card4{
+          box-shadow: 5px 5px 5px grey;                    
+}
+
+.card4>button{
+        background-color: var(--buttoncolor);  
+       border: none;
+       padding: 10px;
+       color: white;                        
+}
+
+/* ----------------------------------------- */
+
+.containernine{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 80px;
+}
+
+.ninebtn>button{
+        padding: 10px;
+        width: 200px;
+        color: var(--textdarkesh);
+        border: 2px solid rgb(179, 178, 178);
+}
+
+/* --------------------- */
+
+.containerten{
+        margin-top: 100px;
+}
+
+.contnttenbtn{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+.contnttenbtn>button{
+        background-color: rgba(197, 197, 233, 0.396);
+        color: var(--buttoncolor);
+        padding: 10px;
+        width: 150px;
+        border: none;
+        font-weight: bold;
+}
+
+.contenttenpera>p{
+        text-align: center;
+        line-height: 1;
+        font-weight: bold;
+        font-size: 25px;
+        color: var(--textdarkesh);
+}
+
+/* ------------------------------------ */
+
+/* containereleven cards working  */
+
+
+.cards {
+  display: flex;
+  height: auto;
+  align-items: stretch; 
+  justify-content: space-between;
+}
+
+.cards > div {
+  height: auto;       
+  width: 320px;        
+  display: flex;
+  flex-direction: column;
+}
+
+
+.crd2 {
+  flex-direction: column;   
+  align-items: center;
+  line-height: 1;
+}
+
+.card2inimage .boy {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+/* ------------------------------------ */
+
+.containertwelve{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: 150px;
+}
+.twelvetexts>button{
+        background-color:rgba(197, 197, 233, 0.396);
+        color: var(--buttoncolor);
+        padding: 12px;
+        font-weight: bold;
+        border: none;
+        width: 150px;
+}
+
+.twelvetexts>.twelhead{
+        font-weight: bold;
+        font-size: 30px;
+        width: 400px;
+}
+
+.twelvetexts>.twelpera{
+        color: var(--colorcontent);
+}
+
+
+/* footer working  */
+
+footer {
+  background:rgba(5, 28, 52, 1);
+  color: #fff;
+  padding: 40px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-left {
+  width: 30%;
+}
+
+.footer-left img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.location-info p {
+  margin: 6px 0;
+}
+
+.footer-right {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.column ul li {
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.heading {
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.socialmedia i {
+  font-size: 22px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  padding: 15px 0;
+  background: #000;
+  border-radius: 5px;
+}
+
+
+/* mediaquries */
+
+@media (max-width: 768px) {
+
+        /* header working  */
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar > .logo > img {
+    width: 110px;
+  }
+
+  .ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btncontainer {
+    margin-left: 0;
+    display: flex;
+    gap: 10px;
+  }
+
+  .btncontainer button {
+    padding: auto;
+  }
+
+
+  /* section working  */
+
+  /* container1  */
+  .containerone {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    padding: 10px;
+  }
+
+  .textonecontainer .txt1 {
+    font-size: 32px !important;
+    width: 100%;
+  }
+
+  .textonecontainer p {
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .imgcontainer img {
+    width: 300px;
+  }
+
+  /* container 2  */
+
+  .containertwo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .containertwo > div {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .containertwo img {
+    width: 50px;  
+    height: auto;
+  }
+
+  .containertwo h4 {
+    font-size: 16px;
+  }
+
+  .containertwo p {
+    font-size: 14px;
+  }
+
+  .containertwo button {
+    width: 80%;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  /* container 3  */
+  .containerthree{
+        width: auto;
+  }
+
+  /* container4  */
+
+  .containerfour {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .containerfour > div {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 90%;
+  }
+
+  .containerfour img {
+    width: 60px;  
+    height: auto;
+  }
+
+  .containerfour h5 {
+    font-size: 16px;
+    margin: 0;
+  }
+
+  .containerfour p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* container5  */
+
+  .containerfive {
+    display: flex;
+    flex-wrap: wrap;      
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .containerfive img {
+    width: 80px;          
+    height: auto;
+  }
+
+  /* container6  */
+  .containersix {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .contantsiximg img {
+    width: 100%;
+    max-width: 300px;  
+    height: auto;
+  }
+
+  .contentsixbox {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .contentsixtext button {
+    width: 80%;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  .contentsixtext .perasixtext {
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .contentsixbox > div {
+    text-align: center;
+    width: 90%;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contentsixbox img {
+    width: 60px; 
+    height: auto;
+  }
+
+  .contentsixbox h4 {
+    font-size: 16px;
+  }
+
+  .contentsixbox p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* container 7 */
+
+  .containerseven {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .contentseventext button {
+    width: auto;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  .contentseventext p {
+    font-size: auto;
+    line-height: 1;
+  }
+
+  /* container 8  */
+
+  .containereightCards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .containereightCards > div {
+    width: 90%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .containereightCards img {
+    width: 100%;
+    max-width: 250px; 
+    height: auto;
+  }
+
+  .containereightCards h3 {
+    font-size: 16px;
+    margin: 0;
+  }
+
+  .containereightCards p {
+    font-size: 14px;
+  }
+
+  .containereightCards button {
+    width: 80%;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  /* container 11 for cards  */
+
+  .containereleven .cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .containereleven .cards > div {
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .containereleven .crd1 img,
+  .containereleven .crd3 img {
+    width: 80%;
+    height: auto;
+  }
+
+  .containereleven .crd2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .containereleven .card2inimage .boy {
+    width: auto;
+    height: auto;
+  }
+
+  .containereleven .card2content h3,
+  .containereleven .card2content p,
+  .containereleven .card2content h4 {
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .containereleven .crd1 h3,
+  .containereleven .crd1 p,
+  .containereleven .crd1 h4 {
+    font-size: 14px;
+  }
+
+  .containereleven .stars {
+    width: auto;
+  }
+
+  /* container 12  */
+
+  .containertwelve {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .twelvetexts button {
+    width: auto;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  .twelvetexts .twelhead {
+    font-size: auto;
+  }
+
+  .twelvetexts .twelpera {
+    font-size: auto;
+  }
+
+  .twelvetexts img {
+    width: auto;
+    height: auto;
+    margin: 5px;
+  }
+
+  .twelveimg img {
+    width: 80%;
+    max-width: 250px;
+    height: auto;
+  }
+  
+
+  /* footer working  */
+
+  .footer-container .footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .footer-left {
+    width: 100%;
+  }
+
+  .footer-left .footlogo img {
+    width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+  }
+
+  .footer-left .location-info p {
+    font-size: 14px;
+    margin: 4px 0;
+  }
+
+  .footer-right {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .footer-right .column {
+    text-align: center;
+  }
+
+  .footer-right .column p.heading {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .footer-right .column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-right .column ul li {
+    margin: 3px 0;
+    font-size: 14px;
+  }
+
+  .footer-right .socialmedia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer-right .socialmedia i {
+    font-size: 20px;
+    margin: 0 5px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    font-size: 13px;
+    padding: 10px 0;
+  }
+}
